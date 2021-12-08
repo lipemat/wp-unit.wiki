@@ -15,10 +15,10 @@ Optionally, you may mark `vendor/yoast/phpunit-polyfills/src/TestCases/TestCaseP
 1. Update the include phpunit directory.
 2. Update the path to the phpunit.phar in `PHP -> Test Frameworks`.
 
-#### phpunit.xml
+## phpunit.xml
 PHPUnit version 9 default to `false` for `convertDeprecationsToExceptions`. You'll want to update your phpunit.xml file to include 'convertDeprecationsToExceptions="true"'.
 
-#### Test cases
+## Test cases
 PHPUnit 9 adds return types on many common methods such as `setUp` and `tearDown`. You'll need to make the method signature match by adding `:void` to existing ovverrides.
 
 (Unlikely) Fixtures now default to new snake case methods such as `set_up` and `tear_down`. These methods may be used for PHP < 7.1 or for some edge case requirements. 
