@@ -19,6 +19,23 @@ Use PHPUnit 7 or above.
 No code was changed to update the minimum so it is possible it may work on older versions. We are no longer going to actively support versions before 6.1.
 
 ## Random Utility Methods Removed from `WP_UnitTestCase_Base`
-1. 
+
+- The file related methods were moved to a new `\Lipe\WP_Unit\Utils\Files` class.
+- The `remove_add_uploads` methods were moved to a new `\Lipe\WP_Unit\Traits\RemoveUploaded` trait.
+
+#### Removed Methods
+1. `prepareTemplate`
+2. `temp_filename`
+3. `unlink`
+4. `rmdir`
+5. `delete_folders`
+6. `prepareTemplate`
+7. `scandir`
+8. `_microtime_to_float`
+9. `delete_user`
+10. `_make_attachment`
+11. `update_post_modified`
+12. `text_array_to_dataprovider`
+13. `skipOnAutomatedBranches`
 
 
