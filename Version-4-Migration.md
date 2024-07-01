@@ -2,3 +2,23 @@ Version 4 has diverged from the WordPress core upstream. While the majority of f
 
 # Migrating From Version 3
 
+## The `data` directory no longer exists.
+This library no longer includes the testing data from WP core.
+
+If you are using items from the `data` directory, you will want to copy them into your local test suite and update the paths using them. 
+
+## Trac Functionality Has Been Removed
+* The `multisite.xml` config has been removed.
+* All methods related to "trac" or "tickets" have been removed from `WP_UnitTestCase_Base`.
+* The `\TracTickets` class has been removed.
+
+## PHPUnit 5 & 6 Is No longer Supported
+Use PHPUnit 7 or above.
+
+## Minimum Required WP Core Version Now 6.1
+No code was changed to update the minimum so it is possible it may work on older versions. We are no longer going to actively support versions before 6.1.
+
+## Random Utility Methods Removed from `WP_UnitTestCase_Base`
+1. 
+
+
