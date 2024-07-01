@@ -38,4 +38,22 @@ No code was changed to update the minimum so it is possible it may work on older
 12. `text_array_to_dataprovider`
 13. `skipOnAutomatedBranches`
 
+## Cleanup Methods Moved To New `\Lipe\WP_Unit\Helpers\Cleanup` Class
+
+Instead of cluttering up the `WP_UnitTestCase_Base` with a bunch of internal methods, they have been moved to a new `\Lipe\WP_Unit\Helpers\Cleanup` class.
+1. `reset__SERVER`
+2. `reset_post_statuses`
+3. `reset_taxonomies`
+4. `reset_post_types`
+5. `reset_lazyload_queue`
+6. `clean_up_global_scope`
+7. `flush_cache`
+8. `unregister_all_meta_keys`
+
+
+## Database Methods Moved to New `\Lipe\WP_Unit\Helpers\DatabaseTransactions` Class.
+1. `commit_transaction`
+2. `start_transaction`
+3. All `_` methods called by commit and start.
+
 
