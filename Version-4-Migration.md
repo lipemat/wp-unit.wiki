@@ -57,4 +57,11 @@ Instead of cluttering up the `WP_UnitTestCase_Base` with a bunch of internal met
 2. `start_transaction`
 3. All `_` methods called by commit and start.
 
+## Killed `Deprecated_TestCase_Base` trait.
+The `Deprecated_TestCase_Base` class was filled with methods and properties which were previously deprecated and left intact for backwards compatibility only. The trait in its entirely has been removed.
+
+These methods and properties are no longer available on the `WP_UnitTestCase_Base` class with no replacement.
+
+You can see everything this trait contained [here](https://github.com/lipemat/wp-unit/blob/version/3/includes/src/Framework/Deprecated_TestCase_Base.php).
+
 
