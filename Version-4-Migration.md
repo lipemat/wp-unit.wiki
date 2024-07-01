@@ -49,6 +49,7 @@ Instead of cluttering up the `WP_UnitTestCase_Base` with a bunch of internal met
 6. `clean_up_global_scope`
 7. `flush_cache`
 8. `unregister_all_meta_keys`
+9. `set_permalink_structure`
 
 
 ## Database Methods Moved to New `\Lipe\WP_Unit\Helpers\DatabaseTransactions` Class.
