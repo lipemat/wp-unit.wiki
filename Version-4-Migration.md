@@ -7,6 +7,8 @@ This library no longer includes the testing data from WP core.
 
 If you are using items from the `data` directory, you will want to copy them into your local test suite and update the paths using them. 
 
+Some test images have been preserved and are now available via the `DIR_TEST_IMAGES` constant. You may migrate uses of `DIR_TESTDATA . '/images` to `DIR_TEST_IMAGES`.
+
 ## Trac Functionality Has Been Removed
 * The `multisite.xml` config has been removed.
 * All methods related to "trac" or "tickets" have been removed from `WP_UnitTestCase_Base`.
