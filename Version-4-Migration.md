@@ -68,4 +68,8 @@ These methods and properties are no longer available on the `WP_UnitTestCase_Bas
 
 You can see everything this trait contained [here](https://github.com/lipemat/wp-unit/blob/version/3/includes/src/Framework/Deprecated_TestCase_Base.php).
 
+## `expectDeprecated` Now Supports Multiple
+
+If a `_deprecated` function is called more than once for the same function, you now must call `expectDeprecated` the same number of times. 
+
 
