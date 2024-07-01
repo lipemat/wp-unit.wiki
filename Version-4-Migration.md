@@ -37,6 +37,7 @@ No code was changed to update the minimum so it is possible it may work on older
 11. `update_post_modified`
 12. `text_array_to_dataprovider`
 13. `skipOnAutomatedBranches`
+14. wpTearDownAfterClass
 
 ## Cleanup Methods Moved To New `\Lipe\WP_Unit\Helpers\Cleanup` Class
 
