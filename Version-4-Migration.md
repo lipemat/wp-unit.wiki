@@ -84,8 +84,8 @@ Now only the first `array $args` argument exists and the shims have been removed
 ## Deprecated Methods Removed From `WP_Http_Remote_Post_TestCase`
 
 The following methods were moved to `\Lipe\WP_Unit\Utils\Requests` a while back and have now been removed from the `WP_Http_Remote_Post_TestCase` class.
-1. `format_json_response`
-2. `format_html_response`
+1. `format_json_response` -> `Requests::json_response`
+2. `format_html_response` -> `Requests::html_response`
 
 The `mock_sent` property has been removed in favor of using `$this->get_all_sent()` to retrieve the results from `\WP_Http_Unit_Test_Transport::get_mocks()`
 
