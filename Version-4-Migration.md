@@ -81,4 +81,12 @@ If a `_doint_it_wrong` function is called more than once for the same function, 
 The `create_object` method used to have 3 arguments on some factory classes which were shimmed in for backward compatibility. 
 Now only the first `array $args` argument exists and the shims have been removed. Merge arguments 2 and 3 into the array to retain functionality. 
 
+## Deprecated Methods Removed From `WP_Http_Remote_Post_TestCase`
+
+The following methods were moved to `\Lipe\WP_Unit\Utils\Requests` a while back and have now been removed from the `WP_Http_Remote_Post_TestCase` class.
+1. `format_json_response`
+2. `format_html_response`
+
+The `mock_sent` property has been removed in favor of using `$this->get_all_sent()` to retrieve the results from `\WP_Http_Unit_Test_Transport::get_mocks()`
+
 
