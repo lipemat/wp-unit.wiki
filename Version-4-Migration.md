@@ -76,4 +76,9 @@ You can see everything this trait contained [here](https://github.com/lipemat/wp
 
 If a `_doint_it_wrong` function is called more than once for the same function, you now must call `expectDoingItWrong` the same number of times. 
 
+## Legacy Args Removed From Factory Classes
+
+The `create_object` method used to have 3 arguments on some factory classes which were shimmed in for backward compatibility. 
+Now only the first `array $args` argument exists and the shims have been removed. Merge arguments 2 and 3 into the array to retain functionality. 
+
 
