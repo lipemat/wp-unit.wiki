@@ -38,7 +38,6 @@ This class was only a proxy for `WP_UnitTestCase` which added a superfluous laye
 6. `prepareTemplate`
 7. `scandir`
 8. `_microtime_to_float`
-9. `delete_user`
 10. `_make_attachment`
 11. `update_post_modified`
 12. `text_array_to_dataprovider`
@@ -58,6 +57,7 @@ Instead of cluttering up the `WP_UnitTestCase_Base` with a bunch of internal met
 7. `flush_cache`
 8. `unregister_all_meta_keys`
 9. `set_permalink_structure`
+10. `delete_user`
 
 
 ## Database Methods Moved to New `\Lipe\WP_Unit\Helpers\DatabaseTransactions` Class.
