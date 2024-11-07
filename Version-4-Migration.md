@@ -20,10 +20,6 @@ Use PHPUnit 7 or above.
 ## Minimum Required WP Core Version Now 6.1
 No code was changed to update the minimum so it is possible it may work on older versions. We are no longer going to actively support versions before 6.1.
 
-## `WP_UnitTestCase_Base` removed
-
-This class was only a proxy for `WP_UnitTestCase` which added a superfluous layer of complexity with no logic. Now using `WP_UnitTestCase` directly.
-
 ## Random Utility Methods Removed from `WP_UnitTestCase`
 
 - The file related methods were moved to a new `\Lipe\WP_Unit\Utils\Files` class.
